@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "mortgage.jenny/jenny-mortgage-tools",
+  "title": "Mortgage Tools by Jenny",
+  "description": "Canadian mortgage calculators: renewal offers, extra payments, break-or-stay, debt consolidation.",
+  "version": "1.0.0",
+  "websiteUrl": "https://jenny.mortgage/mortgage-tools/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.jenny.mortgage/mcp"
+    }
+  ]
+}
