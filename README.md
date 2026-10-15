@@ -2,6 +2,8 @@
 
 # Mortgage Tools by Jenny
 
+[![Mortgage Tools by Jenny - Listed on Claude AI Directory](https://www.claudeai.directory/badge/mortgage-tools-by-jenny)](https://www.claudeai.directory/launches/mortgage-tools-by-jenny)
+
 Six Canadian mortgage calculators that an AI assistant (Claude, ChatGPT and others) can call for you. It is for homeowners and borrowers in Canada who want to compare renewal offers, extra payments, breaking a mortgage early or debt consolidation, using their own figures. Free to use, no account, no sign-in, no email.
 
 ```
@@ -339,4 +341,5 @@ This repository holds documentation only. No source code is published and no ope
 - Licensing information: https://jenny.mortgage/licensing-info.html
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=mortgage.jenny
 - AllMCPs: https://allmcps.com/mcp/mortgage-tools-by-jenny
+- Claude AI Directory: https://www.claudeai.directory/launches/mortgage-tools-by-jenny
 - Calculators you can use in a browser, with no AI assistant: https://jenny.mortgage/calculators/
