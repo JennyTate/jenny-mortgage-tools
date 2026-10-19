@@ -1,0 +1,40 @@
+{
+  "name": "mortgage-tools-by-jenny",
+  "version": "1.0.0",
+  "description": "Local stdio bridge to the hosted Mortgage Tools by Jenny MCP server (https://mcp.jenny.mortgage/mcp). Canadian mortgage calculators; no calculation code in this package.",
+  "license": "Apache-2.0",
+  "author": "Jenny Tate <info@jenny.mortgage>",
+  "homepage": "https://jenny.mortgage/mortgage-tools/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JennyTate/jenny-mortgage-tools.git",
+    "directory": "packages/bridge"
+  },
+  "bugs": {
+    "email": "info@jenny.mortgage"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mortgage",
+    "canada",
+    "mortgage-calculator",
+    "mcp-remote"
+  ],
+  "type": "module",
+  "bin": {
+    "mortgage-tools-by-jenny": "bin/mortgage-tools-by-jenny.js"
+  },
+  "files": [
+    "bin/",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.15.1"
+  }
+}

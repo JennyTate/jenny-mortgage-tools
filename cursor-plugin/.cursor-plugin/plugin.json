@@ -1,0 +1,31 @@
+{
+  "name": "mortgage-tools-by-jenny",
+  "displayName": "Mortgage Tools by Jenny",
+  "version": "1.0.0",
+  "description": "Canadian mortgage calculators: compare renewal offers, extra payments, breaking a mortgage early and debt consolidation, from figures you supply.",
+  "author": {
+    "name": "Jenny Tate",
+    "email": "info@jenny.mortgage"
+  },
+  "homepage": "https://jenny.mortgage/mortgage-tools/",
+  "repository": "https://github.com/JennyTate/jenny-mortgage-tools",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "mortgage",
+    "canada",
+    "ontario",
+    "mortgage calculator",
+    "mortgage renewal",
+    "prepayment",
+    "debt consolidation",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "mortgage",
+    "canada",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

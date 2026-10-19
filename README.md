@@ -12,7 +12,9 @@ https://mcp.jenny.mortgage/mcp
 
 **To add it:** in your assistant's connector settings, add a custom (remote MCP) connector, paste the address above and leave authentication at none. Then start your message with "Use Mortgage Tools by Jenny."
 
-Published by Jenny Tate, an Ontario mortgage agent. Results are educational scenarios, not advice, an approval or a lender quote. This repository holds documentation only.
+The only official endpoint is https://mcp.jenny.mortgage/mcp
+
+Published by Jenny Tate, an Ontario mortgage agent. Results are educational scenarios, not advice, an approval or a lender quote. This repository holds documentation and an open-source [connector kit](#connector-kit); the server's source code is not published.
 
 <img src="assets/result-card-renewal-comparison.png" width="640" alt="Result card comparing two renewal offers over 60 months: scheduled payment, interest, cash costs, cash credits and modeled borrowing cost for each offer, with a warning about unconfirmed cashback repayment terms">
 
@@ -29,6 +31,7 @@ Published by Jenny Tate, an Ontario mortgage agent. Results are educational scen
 - [Accuracy and scope](#accuracy-and-scope)
 - [Privacy](#privacy)
 - [Technical details](#technical-details)
+- [Connector kit](#connector-kit)
 - [Publisher](#publisher)
 - [Support and security](#support-and-security)
 - [Licence and use](#licence-and-use)
@@ -122,6 +125,23 @@ Create `.cursor/mcp.json` in your project with:
   "mcpServers": {
     "Mortgage Tools by Jenny": {
       "url": "https://mcp.jenny.mortgage/mcp"
+    }
+  }
+}
+```
+
+The [`cursor-plugin/`](cursor-plugin/) folder in this repository holds the same address as a Cursor plugin (`.cursor-plugin/plugin.json` and `mcp.json`).
+
+### Claude Desktop or any client that runs a local command (npx bridge)
+
+For a client that starts MCP servers as local commands instead of adding a remote address, use the stdio bridge in [`packages/bridge/`](packages/bridge/). It needs Node.js 18 or later and forwards to the official address only. The package is not on npm yet; this snippet works once it is published. In Claude Desktop, add this to `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "mortgage-tools-by-jenny": {
+      "command": "npx",
+      "args": ["-y", "mortgage-tools-by-jenny"]
     }
   }
 }
@@ -311,6 +331,18 @@ JSON config for clients that take one. The key that holds the servers differs by
 
 There is also a [Markdown version of the public page for AI agents](https://jenny.mortgage/mortgage-tools/index.md).
 
+## Connector kit
+
+The connector kit is the open-source part of this repository, under Apache-2.0. It holds configuration and a bridge only: no calculation logic and no server code.
+
+| Path | What it is |
+|---|---|
+| [`cursor-plugin/`](cursor-plugin/) | Cursor plugin: `.cursor-plugin/plugin.json` and an `mcp.json` that points at `https://mcp.jenny.mortgage/mcp` |
+| [`packages/bridge/`](packages/bridge/) | `mortgage-tools-by-jenny`, a stdio bridge built on [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) with the official address fixed in the code |
+| [`server.json`](server.json) | Official MCP Registry entry, `mortgage.jenny/jenny-mortgage-tools` |
+
+The only official endpoint is https://mcp.jenny.mortgage/mcp. A package or plugin that points anywhere else is not published by Jenny Tate.
+
 ## Publisher
 
 Jenny Tate, Mortgage Agent Level 1, FSRA licence M22002086. Tango Financial FSRA 13691.
@@ -324,13 +356,13 @@ ChatGPT, Claude, Perplexity, Vibe, Grok, Cursor and VS Code are products of thei
 - Questions and problems: info@jenny.mortgage
 - Security problems: see [SECURITY.md](SECURITY.md)
 
-Source code is not published here, so pull requests cannot change the service. Reports of wrong figures, unclear wording or broken setup steps are welcome by email.
+The server's source code is not published here, so pull requests cannot change the service. Reports of wrong figures, unclear wording or broken setup steps are welcome by email.
 
 ## Licence and use
 
 The service is free to use: Jenny does not charge for the tools, and there is no payment step. Any cost of your assistant's own plan is separate.
 
-This repository holds documentation only. No source code is published and no open-source licence is granted. All rights in the name "Mortgage Tools by Jenny", the texts and the images are reserved by the publisher. See [LICENSE-NOTE.md](LICENSE-NOTE.md). Use of the service is covered by the [terms of service](https://jenny.mortgage/terms-of-service.html).
+The [connector kit](#connector-kit) is licensed under Apache-2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The hosted server and its calculation code are not published here and are not covered by the licence. The names "Jenny Tate" and "Mortgage Tools by Jenny", the guide texts, the documentation texts and the images are not licensed: all rights in them are reserved by the publisher (Apache-2.0 section 6). See [LICENSE-NOTE.md](LICENSE-NOTE.md). Use of the service is covered by the [terms of service](https://jenny.mortgage/terms-of-service.html).
 
 ## Links
 

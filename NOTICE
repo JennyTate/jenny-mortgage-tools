@@ -1,0 +1,21 @@
+Mortgage Tools by Jenny: connector kit
+Copyright 2026 Jenny Tate
+
+This product includes software licensed under the Apache License, Version 2.0
+(see LICENSE). The licence covers the connector kit only: the configuration
+files, the Cursor plugin folder and the stdio bridge in packages/bridge.
+
+Not included and not licensed:
+- The hosted server at https://mcp.jenny.mortgage/mcp and its calculation code.
+  Neither is published in this repository.
+- The names "Jenny Tate" and "Mortgage Tools by Jenny", the guide texts, the
+  documentation texts and the images (including everything in assets/).
+  As Apache License 2.0 section 6 states, the licence does not grant
+  permission to use the trade names, trademarks, service marks or product
+  names of the Licensor. All rights in them are reserved by the publisher.
+
+The only official endpoint is https://mcp.jenny.mortgage/mcp
+Official MCP Registry name: mortgage.jenny/jenny-mortgage-tools
+
+Publisher: Jenny Tate, Mortgage Agent Level 1, FSRA licence M22002086.
+Tango Financial FSRA 13691.

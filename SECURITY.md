@@ -21,5 +21,5 @@ Please do not include anyone's personal information in a report.
 ## Scope
 
 - The service has no accounts and no sign-in, and it does not store the figures sent to it.
-- This repository holds documentation only. The server's source code is not published here.
+- This repository holds documentation and the connector kit (configuration and a stdio bridge). The server's source code is not published here.
 - Please keep testing light: do not flood the service with requests. It limits requests per network address.
