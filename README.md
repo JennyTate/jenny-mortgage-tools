@@ -4,6 +4,8 @@
 
 [![Mortgage Tools by Jenny - Listed on Claude AI Directory](https://www.claudeai.directory/badge/mortgage-tools-by-jenny)](https://www.claudeai.directory/launches/mortgage-tools-by-jenny)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jennytate-jenny-mortgage-tools-f567654d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jennytate-jenny-mortgage-tools-f567654d)
+
 Six Canadian mortgage calculators that an AI assistant (Claude, ChatGPT and others) can call for you. It is for homeowners and borrowers in Canada who want to compare renewal offers, extra payments, breaking a mortgage early or debt consolidation, using their own figures. Free to use, no account, no sign-in, no email.
 
 ```
